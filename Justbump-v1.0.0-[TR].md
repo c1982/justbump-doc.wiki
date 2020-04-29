@@ -29,13 +29,9 @@ feat: yeni acayip özellik eklendi
 
 Örnekler:
 
-- `feat`: (uygulama ile ilgili bir özellik geldiği zaman kullanılır)
-- `fix`: (uygulamada bir hatayı düzelttiğiniz zaman kullanılır)
-- `docs`: (dokümantasyon ile ilgili bir şeyler olduğu zaman)
-- `style`: (kod ile alakalı format, stil veya imla hatalarını kapsar)
-- `refactor`: (uygulamadaki kod iyileştirmelerinde kullanılır)
-- `test`: (test eklendiğinde, silindiğinde veya değiştirildiğinde kullanılır)
-- `chore`: (ıvır zıvır işlerle alakalı değişilikleri kapsar)
+- `fix`: tipi uygulamada bir hata düzeltmeye işaret etmelidir. Bu semantic versionlamada **PATCH**'e tekabul eder.
+- `feat`: tipi uygulamaya yeni bir özellik eklendiğine işaret etmelidir. Bu semantic versionlamada **MINOR** alanına tekabul eder.
+- `BREAKING CHANGE`: Uygulamada büyük bir değişimin olduğuna işaret etmelidir. Commit mesajın içinde geçmesi yeterlidir, herhangi bir tipe bağlı değildir. Bu semantic versionlamada **MAJOR** alanına tekbul eder.
 
 Referanslar:
 - https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
@@ -45,9 +41,9 @@ Referanslar:
 
 ### Semantic Versionlama
 
-Jusbump, otomatik oluşturduğu version numarasını gravatar'ın ve github'ın kurucularından Tom Preston-Werner'in  yazdığı Semantic Versioning (semver.org) dokümantasyonuna göre hesaplar.
+Jusbump, otomatik oluşturduğu version numarasını gravatar'ın ve github'ın kurucularından [Tom Preston-Werner](https://tom.preston-werner.com/)'in yazdığı Semantic Versioning ([semver.org](https://semver.org/)) dokümantasyonuna göre hesaplar.
 
-Buna göre version arttırımı şuna göre gitmektedir.
+Buna göre version arttırımı aşağıdaki formatta ilerlemektedir;
 
 ```
 major.minor.patch-prerelease+build
@@ -58,3 +54,7 @@ major.minor.patch-prerelease+build
 - 0.1.10-beta.1
 - 1.10.1
 - 2.5.18-RC.2+big-feature
+
+### İletişim
+
+Oğuzhan YILMAZ - aspsrc@gmail.com
