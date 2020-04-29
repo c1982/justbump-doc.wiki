@@ -1,4 +1,4 @@
-Justbump aracı, gönderdiğiniz anlamsal commit (semantic commit) mesajlarını analiz ederek otomatik version numarası oluşturur veya arttırır. Oluşturduğu version bilgisini repository içinde VERSION dosyasına commit eder.
+Justbump aracı, gönderdiğiniz anlamsal commit (semantic commit) mesajlarını analiz ederek otomatik versiyon numarası oluşturur veya arttırır. Oluşturduğu versiyon bilgisini repository içinde VERSION dosyasına commit eder.
 
 ### Kurulum
 
@@ -48,6 +48,7 @@ feat(lang): add polish language
 ```
 
 Referanslar:
+
 - https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
 - https://www.conventionalcommits.org/
 - https://seesparkbox.com/foundry/semantic_commit_messages
