@@ -1,20 +1,20 @@
-Justbump aracı gönderdiğiniz anlamsal commit (semantic commit) mesajlarını analiz ederek otomatik bir version numarası çıkartır ve repository'nin içindeki VERSION dosyasına yazar.
+Justbump aracı, gönderdiğiniz anlamsal commit (semantic commit) mesajlarını analiz ederek otomatik version numarası oluşturur veya arttırır. Oluşturduğu version bilgisini repository içinde VERSION dosyasına commit eder.
 
 ### Kurulum
 
 https://github.com/apps/justbump adresinden "Install" butonuna basmanız yeterli.
 
-### Konfigurasyon
+### Konfigürasyon
 
 Justbump herhangi bir konfigürasyon içermez.
 
 ### Kullanım
 
-Justbump'ı github hesabınıza eklediğinizde justbump izin verilen repository'lerinizi izler. Kullanmaya başlamak için sadece semantic commit atmanız yeterlidir.
+Justbump'ı kullanmak için Semantic Commit veya Conventional Commits denilen belirli kurallar çerçevesinde hareket etmeniz yeterlidir. Justbump bu kurallara göre projenizin versiyonunu hesaplar ve ilerletir.
 
 ##### Semantic Commit Mesaj
 
-Semantic commit mesajlarını kullanmayı alışkanlık haline getirmek sizi daha iyi bir programcı yapar. Bu basit ve etkili sistematik ile Justbump'ı kullanmaya başlayabilirsiniz.
+Semantic Commit mesajlarını kullanmayı alışkanlık haline getirmek sizi daha iyi bir programcı yapar. Günümüzde bu basit ve etkili sistematik neredeyse Continuous Integration'ın başını temsil eder.
 
 #### örnek
 
@@ -27,11 +27,25 @@ feat: yeni acayip özellik eklendi
 +-------> Mesajın tipi: chore, docs, feat, fix, refactor, style, test, ci, build
 ```
 
-Örnekler:
-
 - `fix`: tipi uygulamada bir hata düzeltmeye işaret etmelidir. Bu semantic versionlamada **PATCH**'e tekabul eder.
 - `feat`: tipi uygulamaya yeni bir özellik eklendiğine işaret etmelidir. Bu semantic versionlamada **MINOR** alanına tekabul eder.
-- `BREAKING CHANGE`: Uygulamada büyük bir değişimin olduğuna işaret etmelidir. Commit mesajın içinde geçmesi yeterlidir, herhangi bir tipe bağlı değildir. Bu semantic versionlamada **MAJOR** alanına tekbul eder.
+- `BREAKING CHANGE`: Uygulamada büyük bir değişimin olduğuna işaret etmelidir. Commit mesajın içinde geçmesi yeterlidir, herhangi bir tipe bağlı değildir. Bu semantic versiyonlamada **MAJOR** alanına tekabul eder.
+
+Örnekler:
+
+Breaking change;
+
+```
+feat: allow provided config object to extend other configs
+
+BREAKING CHANGE: `extends` key in config file is now used for extending other config files
+```
+
+Kapsam ile birlikte yeni özellik;
+
+```
+feat(lang): add polish language
+```
 
 Referanslar:
 - https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
@@ -39,11 +53,11 @@ Referanslar:
 - https://seesparkbox.com/foundry/semantic_commit_messages
 - http://karma-runner.github.io/1.0/dev/git-commit-msg.html
 
-### Semantic Versionlama
+### Semantic Versiyonlama
 
-Jusbump, otomatik oluşturduğu version numarasını gravatar'ın ve github'ın kurucularından [Tom Preston-Werner](https://tom.preston-werner.com/)'in yazdığı Semantic Versioning ([semver.org](https://semver.org/)) dokümantasyonuna göre hesaplar.
+Justbump, otomatik oluşturduğu versiyon numarasını gravatar'ın ve github'ın kurucularından [Tom Preston-Werner](https://tom.preston-werner.com/)'in yazdığı Semantic Versioning ([semver.org](https://semver.org/)) dokümantasyonuna göre hesaplar.
 
-Buna göre version arttırımı aşağıdaki formatta ilerlemektedir;
+Buna göre versiyon arttırımı aşağıdaki biçimde ilerlemektedir;
 
 ```
 major.minor.patch-prerelease+build
