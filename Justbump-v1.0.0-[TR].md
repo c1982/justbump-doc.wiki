@@ -1,4 +1,4 @@
-Justbump aracı, gönderdiğiniz anlamsal commit (semantic commit) mesajlarını analiz ederek otomatik versiyon numarası oluşturur veya arttırır. Oluşturduğu versiyon bilgisini repository içinde VERSION dosyasına commit eder.
+Justbump aracı, gönderdiğiniz anlamsal commit (semantic commit) mesajlarını analiz ederek otomatik versiyon numarası oluşturur veya arttırır. Oluşturduğu versiyon bilgisini yeni bir TAG ekleyerek repository'e bildirir.
 
 ### Kurulum
 
