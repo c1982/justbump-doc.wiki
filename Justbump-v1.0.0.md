@@ -1,4 +1,4 @@
-The Justbump tool analyzes the semantic commit messages you push, creating an automatic version number. It commits the version information it creates to the VERSION file in the repository.
+The Justbump tool analyzes the semantic commit messages you push, creating an automatic version number. It commits the version information it creates to the TAG in the repository.
 
 ### Installation
 
